@@ -1,0 +1,21 @@
+Session: C:\Users\lzaha\recordings\20261206_033812_drone_bench3
+Nodes: [1, 2, 3, 4]   c = 343.2 m/s   band = (200, 8000) Hz   f0 = (900.0, 1150.0) Hz   det >= 4.0 dB
+Node latency offsets (site.json offsets_us, subtracted): node1 +0.0 us, node2 -8.7 us, node3 +2045.3 us, node4 +1989.9 us
+
+== Clock fit (TSF vs sample counter) ==
+  node1 p1: 20092 blocks,   201.2 s, fs=48000.098 Hz (+2.0 ppm), jitter(med) 76.4 us
+  node2 p1: 16773 blocks,   169.3 s, fs=47999.963 Hz (-0.8 ppm), jitter(med) 101.6 us
+  node2 p2: NO valid TSF timestamps (Wi-Fi was not connected?)
+  node2 p3: NO valid TSF timestamps (Wi-Fi was not connected?)
+  node2 p4: NO valid TSF timestamps (Wi-Fi was not connected?)
+  node2 p5: 3187 blocks,    31.9 s, fs=47999.967 Hz (-0.7 ppm), jitter(med) 96.7 us
+  node3 p1: 16913 blocks,   169.3 s, fs=47998.726 Hz (-26.5 ppm), jitter(med) 25.3 us
+  node3 p2: NO valid TSF timestamps (Wi-Fi was not connected?)
+  node3 p3: 3191 blocks,    31.9 s, fs=47998.721 Hz (-26.7 ppm), jitter(med) 23.6 us
+  node4 p1: 20104 blocks,   201.2 s, fs=47998.716 Hz (-26.7 ppm), jitter(med) 23.5 us
+
+== Processing windows ==
+  windows: 803, with drone detected: 544
+  position fixes: 426 (accepted, rms <= 300 us: 418)
+  TDOA residual rms: median 4.5 us
+  median HDOP 52.58, VDOP 42.39  (1 us timing error ≈ 0.03 cm × DOP)

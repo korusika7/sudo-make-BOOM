@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-06T03:33:44",
+  "start_unix": 1796520824.9244971,
+  "port": 5005,
+  "host": "Roman",
+  "tag": "drone_bench2",
+  "stopped": "2026-12-06T03:36:00",
+  "nodes": {
+    "4": {
+      "packets": 13590,
+      "lost_blocks": 17,
+      "late": 0,
+      "parts": 1
+    },
+    "3": {
+      "packets": 13590,
+      "lost_blocks": 17,
+      "late": 0,
+      "parts": 1
+    },
+    "2": {
+      "packets": 13544,
+      "lost_blocks": 55,
+      "late": 0,
+      "parts": 1
+    },
+    "1": {
+      "packets": 13589,
+      "lost_blocks": 15,
+      "late": 0,
+      "parts": 1
+    }
+  }
+}

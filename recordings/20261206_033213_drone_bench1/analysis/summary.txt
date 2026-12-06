@@ -1,0 +1,15 @@
+Session: C:\Users\lzaha\recordings\20261206_033213_drone_bench1
+Nodes: [1, 2, 3, 4]   c = 343.2 m/s   band = (200, 8000) Hz   f0 = (900.0, 1150.0) Hz   det >= 4.0 dB
+Node latency offsets (site.json offsets_us, subtracted): node1 +0.0 us, node2 -8.7 us, node3 +2045.3 us, node4 +1989.9 us
+
+== Clock fit (TSF vs sample counter) ==
+  node1 p1: 8602 blocks,    86.1 s, fs=48000.089 Hz (+1.8 ppm), jitter(med) 102.6 us
+  node2 p1: 8517 blocks,    86.1 s, fs=47999.960 Hz (-0.8 ppm), jitter(med) 78.6 us
+  node3 p1: 8606 blocks,    86.1 s, fs=47998.721 Hz (-26.6 ppm), jitter(med) 9.8 us
+  node4 p1: 8606 blocks,    86.1 s, fs=47998.715 Hz (-26.8 ppm), jitter(med) 9.2 us
+
+== Processing windows ==
+  windows: 343, with drone detected: 115
+  position fixes: 77 (accepted, rms <= 300 us: 74)
+  TDOA residual rms: median 2.1 us
+  median HDOP 122.85, VDOP 72.15  (1 us timing error ≈ 0.03 cm × DOP)

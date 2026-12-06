@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-06T03:14:23",
+  "start_unix": 1796519663.712903,
+  "port": 5005,
+  "host": "Roman",
+  "tag": "dir1",
+  "stopped": "2026-12-06T03:16:13",
+  "nodes": {
+    "3": {
+      "packets": 10964,
+      "lost_blocks": 0,
+      "late": 0,
+      "parts": 1
+    },
+    "1": {
+      "packets": 10963,
+      "lost_blocks": 1,
+      "late": 0,
+      "parts": 1
+    },
+    "2": {
+      "packets": 10962,
+      "lost_blocks": 2,
+      "late": 0,
+      "parts": 1
+    },
+    "4": {
+      "packets": 10910,
+      "lost_blocks": 1,
+      "late": 0,
+      "parts": 1
+    }
+  }
+}
